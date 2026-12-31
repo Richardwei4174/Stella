@@ -1,0 +1,56 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+credentials*.json
+secrets.*
+secrets/
+.aws/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+.pytest_cache/
+.venv-*/
+env/
+
+# AI model weights
+*.gguf
+*.safetensors
+*.onnx
+*.pt
+*.pth
+*.bin
+weights/
+.ollama/
+/models/
+
+# Private memory
+*.db
+*.sqlite
+*.sqlite3
+memory_data/
+private/
+conversations/
+transcripts/
+recordings/
+*.local.*
+
+# Unreviewed benchmark results
+/benchmarks/**/results/
+/benchmarks/**/outputs/
+/benchmarks/**/*.jsonl
